@@ -1,0 +1,17 @@
+//Creamos la pagina que salta cuando hay un error
+import { useNavigate } from 'react-router-dom';
+
+function NoEncontrado() {
+  const navigate = useNavigate();
+
+  return (
+    <div className="estado estado--vacio">
+      <h2>404 · Página no encontrada</h2>
+      <button type="button" className="btn btn--secundario" onClick={() => navigate(-1)}>
+        ← Volver
+      </button>
+    </div>
+  );
+}
+
+export default NoEncontrado;
