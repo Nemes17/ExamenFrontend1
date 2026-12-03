@@ -1,3 +1,4 @@
+//Creamos el store del carrito, donde se almacenan los productos agregados al carrito y se pueden modificar las cantidades o eliminar productos
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 

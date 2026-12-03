@@ -1,3 +1,4 @@
+//Creamos la página de resumen, donde se muestra un resumen de la compra y se puede finalizar la compra o vaciar el carrito
 import { useState, useEffect } from 'react';
 
 import { useCarritoStore } from '../store/useCarritoStore.js';

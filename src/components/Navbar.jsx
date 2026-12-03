@@ -1,3 +1,4 @@
+//Creamos el navbar que contiene los botones de navegación de la aplicación
 import { useNavigate, useLocation } from 'react-router-dom';
 
 const BOTONES = [

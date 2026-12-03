@@ -1,3 +1,4 @@
+//Creamos la pagina del carrito, donde se muestran los productos agregados al carrito y se pueden modificar las cantidades o eliminar productos
 import { useNavigate } from 'react-router-dom';
 
 import { useCarritoStore } from '../store/useCarritoStore.js';

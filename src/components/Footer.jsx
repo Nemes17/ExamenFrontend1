@@ -1,3 +1,4 @@
+//creamos Footer que contiene informacion del estudiante,ficha y las apis utilizadas
 function Footer() {
   const anio = new Date().getFullYear();
 
